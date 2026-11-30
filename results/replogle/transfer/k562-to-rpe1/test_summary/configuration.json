@@ -1,0 +1,61 @@
+{
+  "complete_five_split": true,
+  "partition": "test",
+  "protocol": "k562_to_rpe1",
+  "seeds": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "source_sha256": {
+    "configs/replogle_evaluation.json": "c472d3f57970bf2ba6ed47af333139fefeaa4510f3ca466a8a1655b2b30694e5",
+    "gears/depmap.py": "75a659127ee80571b9aa0821192ac16fb8cbdd3ae90e0eba5919cc8c0d89ea78",
+    "gears/inference.py": "744668b54fa05c0493baefad3da6fdccfa658426db5d0519b27a2d3f4f036dd7",
+    "gears/model.py": "b8d10763e2ff98cf518fd56c594c85eece8856c766ea150090e027df4b193992",
+    "gears/replogle_model.py": "8127457fc81c69bf9e5177f0018bc73a6ada5a3431153a11fadf50dfc4bac72e",
+    "scripts/replogle_data/__init__.py": "381db865d247fd6ad2e1be70d7fe61675c81e57078dc9ea188a9dfc8428dd335",
+    "scripts/replogle_data/io.py": "c67fca4d4b3d35547897557794781aadf46691d2cc2aa8c2ef07a9ecb01ccfc1",
+    "scripts/replogle_data/protocol.py": "89a9fcfcf11cb4ae386b0bc000f910bbe694250bf9c51ffca0b6fa4ab50b1659",
+    "scripts/replogle_data/workflow.py": "ad5e0e78f9a90934f9da40d4245109be70d5d4e9090556907f4ce323b62a6afe",
+    "scripts/replogle_evaluation/__init__.py": "b9f64cac32689e6acc31296422d4e46763044693ee1bc2affaaf14f262449725",
+    "scripts/replogle_evaluation/artifacts.py": "81b0af3b2a73cd9e6be5455f5c2e4e901174c7071353eb98a4bf8c4219829e44",
+    "scripts/replogle_evaluation/dataset.py": "86e78d4925c346955fe52da5fa5772af4128f650e823e9a502a826806498c0d5",
+    "scripts/replogle_evaluation/metrics.py": "005c891e6b7772ab8df0e85505034a9d8e3ce41a9bec2f0bc5cdeb0524dbf0c6",
+    "scripts/replogle_evaluation/prediction.py": "c41f5f07b679a44e0999a353cc8128b7e3b4790667a877d01a6f25244925edde",
+    "scripts/replogle_evaluation/summary.py": "cc1bb6ca0d362916546e687372f55ff204e4930bbef0a92cf101b2a69143fc19",
+    "scripts/replogle_evaluation/workflow.py": "997e6dc9f55bef89a9b4d846b34fed5438448bd8f1cbcf4c9b30656d8451927d",
+    "scripts/replogle_test.py": "744678f15f3d97c1145e06a328f4a53c535d169f7d9bb20b6b9b84bc2eac9b79",
+    "scripts/replogle_training/artifacts.py": "2846670b1cd1170d118e51fde0a91ba174bea3429d7d91d34dd272589d64d735",
+    "scripts/replogle_training/dataset.py": "60a3c46302a609d1c58d0f24571c301c79e3ddfda79faad2e76e09d0c83b384d"
+  },
+  "sources": {
+    "runs\\k562_to_rpe1\\seed_1\\A\\test": "949683964b238f41363669e2890f90101a57f2256072e66222355cd13518e2d2",
+    "runs\\k562_to_rpe1\\seed_1\\B\\test": "31b384beb7e8890a646867bc6c7be787a87ee3c9ab8887d5b9aba68d379ab4d0",
+    "runs\\k562_to_rpe1\\seed_1\\C\\test": "ce9938a02360a048d5a1015872719ca7758e15eb1e0b019aab63ec365bc68e34",
+    "runs\\k562_to_rpe1\\seed_1\\Copy-effect\\test": "554855bb1a86a686799aa2c8a5e33d0e2358f3df2dfb8b184d8fa799f7d16ef6",
+    "runs\\k562_to_rpe1\\seed_2\\A\\test": "5240e30454a30b01a8f9ac00049aada6b650b1fa88b9801aef93ff79d302187c",
+    "runs\\k562_to_rpe1\\seed_2\\B\\test": "83c23929c26a9b621bc72b8a0d4bf7ad1faa56d769f574eddd8fb73aa27f9be2",
+    "runs\\k562_to_rpe1\\seed_2\\C\\test": "92503a8a03b1d67eea21d8304da94fc48402dcdd9dd19466a7a017b2a8db7eea",
+    "runs\\k562_to_rpe1\\seed_2\\Copy-effect\\test": "d6250a3781133311c8bae16d52215dc2f6eb366a46edce07ee3e124e54f3e52b",
+    "runs\\k562_to_rpe1\\seed_3\\A\\test": "14c13a13deef7236677c45d4095c28eb153397e6832c3fd8578e9fb3677320bb",
+    "runs\\k562_to_rpe1\\seed_3\\B\\test": "48fac07e512eb66a4832d50b9b4b48b332417261088a84f134231cebebefd994",
+    "runs\\k562_to_rpe1\\seed_3\\C\\test": "df93dbfaaa55f67cba5106e0670462166e3a8a05f5c8f9223271f8c1ee62af3a",
+    "runs\\k562_to_rpe1\\seed_3\\Copy-effect\\test": "ebdf0123cdf551ed60d1981ba1c0a3bf74377e22d14ecbc1c880b4dd2bff23e1",
+    "runs\\k562_to_rpe1\\seed_4\\A\\test": "111dedaf9036c6a46f52d1311f077f1068e8b3d05e466a1b158fb6415dba6767",
+    "runs\\k562_to_rpe1\\seed_4\\B\\test": "6f7a99eec050fe20aa58b0b2776b5e75df1140e93653225be346d46821becb6f",
+    "runs\\k562_to_rpe1\\seed_4\\C\\test": "7204658d4a22289826197dd34fe10edb56008d78f763608b144fbf3482501098",
+    "runs\\k562_to_rpe1\\seed_4\\Copy-effect\\test": "7b3b24b131a0bcd2b06a9dce6170973bd8abe05dd75851aa7d8228b2e4ee4ef0",
+    "runs\\k562_to_rpe1\\seed_5\\A\\test": "724afb00239da2f2c20fd859eced99567b53fec89c4666a4b2a337e4e5e23902",
+    "runs\\k562_to_rpe1\\seed_5\\B\\test": "0a99472547655c2f019e446f74827af4c576de44a8824ed672a60f7a4b94d271",
+    "runs\\k562_to_rpe1\\seed_5\\C\\test": "dece6e60b92792c7abac7fd3db4806e85c3d367c8eccf6a15f6a75a737698aa3",
+    "runs\\k562_to_rpe1\\seed_5\\Copy-effect\\test": "e4e4db829f87dc6ac677d572c410295039631c93e6b953fc00c3158dc4bbce99"
+  },
+  "variants": [
+    "A",
+    "B",
+    "C",
+    "Copy-effect"
+  ]
+}

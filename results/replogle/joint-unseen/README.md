@@ -7,7 +7,8 @@ seed 101) were trained and then evaluated on 26 November 2026 with the unchanged
 [evaluation workflow](../../../docs/replogle-evaluation.md). Each split tests 126
 held-out targets in both K562 and RPE1 (252 conditions). All 15 test outputs passed
 `replogle_test.py verify`, and every reloaded checkpoint reproduced its training
-validation score before test scoring. Transfer tasks were not run.
+validation score before test scoring. Transfer results are in
+[../transfer/](../transfer/README.md).
 
 ## Main results (test, overall, mean ± sample SD over five splits)
 

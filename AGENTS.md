@@ -13,7 +13,8 @@
 - Additive and fitted linear baselines have five validation/test panels. Published
   historical and new corrected-batching GEARS/replacement/residual Set Transformer
   checkpoints have matched five-split final-test results. Norman DepMap comparisons
-  remain pending. Replogle `main` A/B/C has five-split final-test results.
+  remain pending. Replogle `main` and both transfer tasks have five-split A/B/C
+  final-test results.
 
 ## Development rules
 - Preserve existing model behavior unless a requested change requires otherwise.
@@ -43,7 +44,9 @@
   A/B/C checkpoints and transfer Copy-effect, with validation-first testing,
   explicit control-offset correction and matched response/similarity outputs.
 - [Replogle joint-unseen results](results/replogle/joint-unseen/README.md): curated
-  five-split A/B/C final-test summary (10 epochs); transfer tasks not yet run.
+  five-split A/B/C final-test summary (10 epochs).
+- [Replogle transfer results](results/replogle/transfer/README.md): both transfer
+  directions, five-split A/B/C plus Copy-effect final-test summaries.
 - [Norman splits](docs/norman-splits.md): split rules, provenance, file map,
   GEARS integration limits, and portable verify/generate/test commands.
 - `scripts/norman_splits.py verify` audits hashes and reconstructs assignments.
