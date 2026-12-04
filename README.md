@@ -58,6 +58,8 @@ described in [docs/norman-neural-test.md](docs/norman-neural-test.md).
 | `scripts/norman_train.py`, `scripts/run_norman_all.py` | train one run, or all planned runs (skips finished ones) |
 | `scripts/norman_additive*`, `scripts/norman_linear*` | additive and fitted linear baselines |
 | `scripts/norman_neural_test.py`, `scripts/norman_corrected_neural_test.py` | inference-only test scoring of the first- and second-round checkpoints |
+| `scripts/norman_delta_metrics.py` | Pearson-delta and residual-from-additive test metrics for all five models ([docs](docs/norman-delta-metrics.md)) |
+| `scripts/norman_lr_sensitivity_test.py` | split-1 learning-rate schedule sensitivity (gamma 0.9 vs upstream 0.5) ([docs](docs/norman-lr-sensitivity.md)) |
 | `results/norman/gears*_train101/` | first-round training runs (historical batching) |
 | `results/norman/coexpression_shared_v1/` | second-round GEARS and Set Transformer runs |
 | `results/norman/residual_comparison_v1/` | second-round residual Set Transformer runs |
