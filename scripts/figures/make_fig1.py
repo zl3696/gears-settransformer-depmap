@@ -82,10 +82,10 @@ for (y0, *_), (y1, *_) in zip(rows[:-1], rows[1:]):
     arrow(bx + bw / 2, y0 - 0.1, bx + bw / 2, y1 + bh + 0.1)
 
 # Set Transformer options (Norman)
-box(93.2, 31.2, 17.2, 11.2, "white", BLUE_E, lw=1.0)
-text(101.8, 39.6, "sum + MLP", size=6.3, color=GRAY_E)
-text(101.8, 36.3, "Set Transformer", size=6.3, color=BLUE_E, weight="bold")
-text(101.8, 33.2, "residual ST", size=6.3, color=BLUE_E, weight="bold")
+box(93.2, 29.3, 17.2, 15.0, "white", BLUE_E, lw=1.0)
+text(101.8, 41.6, "sum + MLP", size=6.3, color=GRAY_E)
+text(101.8, 38.0, "Set Transformer", size=6.3, color=BLUE_E, weight="bold")
+text(101.8, 33.3, "residual\nSet Transformer", size=6.3, color=BLUE_E, weight="bold")
 arrow(93.0, 36.8, bx + bw + 0.2, 36.8, color=BLUE_E)
 
 # DepMap (Replogle) into GO embedding
