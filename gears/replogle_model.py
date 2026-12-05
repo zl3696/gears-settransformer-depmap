@@ -15,7 +15,8 @@ class ReplogleModel(GEARS_Model):
             raise ValueError('variant must be A, B or C')
         if args.get('pert_agg', 'sum') != 'sum' or args.get('uncertainty', False):
             raise ValueError('Replogle A/B/C use original sum fusion without uncertainty')
-        super().__init__(args)
+        # Keep the original fusion initialization order used to train A/B/C.
+        super().__init__({**args, 'fork_aggregation_rng': False})
         self.variant = variant
         # Base GEARS keeps graphs as plain attributes. Register them for portable
         # state dictionaries and device moves in this independent model path.

@@ -168,7 +168,10 @@ class GEARS_Model(torch.nn.Module):
         self.pert_agg = args.get('pert_agg', 'sum')
         if self.pert_agg not in ('sum', 'set_transformer', 'residual_set_transformer'):
             raise ValueError("pert_agg must be 'sum', 'set_transformer' or 'residual_set_transformer'")
-        with torch.random.fork_rng(devices=[]):
+        # Replogle A/B/C were trained with the fusion MLP drawn from the main RNG
+        # stream; they pass fork_aggregation_rng=False to keep that initialization.
+        fork_rng = args.get('fork_aggregation_rng', True)
+        with torch.random.fork_rng(devices=[], enabled=fork_rng):
             if self.pert_agg in ('sum', 'residual_set_transformer'):
                 # Initialize this first so residual and sum share the exact
                 # original fusion weights under the same seed.
