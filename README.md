@@ -65,14 +65,15 @@ uses the shared form. See [docs/model-variants.md](docs/model-variants.md).
 | Fig. 6 and Fig. A2 joint prediction, cross-line similarity | `scripts/replogle_test.py` | [results/replogle/joint-unseen/](results/replogle/joint-unseen/README.md) |
 | Fig. 7 cross-cell-line transfer, Copy-effect | `scripts/replogle_test.py` | [results/replogle/transfer/](results/replogle/transfer/README.md) |
 
-Not yet in this repository: the DepMap ridge baseline (Fig. 6 and 7), the plotting
-scripts for Fig. 3–7, and the processed-data folder linked from the report.
+Not yet in this repository: the DepMap ridge baseline (Fig. 6 and 7) and the plotting
+scripts for Fig. 3–7. Both are kept by teammates for now.
 
 ## Repository layout
 
 | Path | Contents |
 |---|---|
 | `gears/` | GEARS with the aggregation modes, the batching fix, the Replogle model and DepMap alignment |
+| `priors/depmap/` | fixed MORPH DepMap gene-effect bundle for Replogle variant C, with provenance |
 | `splits/norman/` | five frozen 76/26/26 pair splits (seeds 1–5) and saved control assignments |
 | `configs/` | training protocols, run plans and pinned test configurations for both datasets |
 | `scripts/norman_*` | Norman training, baselines, test scoring, delta metrics and LR sensitivity |
@@ -83,15 +84,17 @@ scripts for Fig. 3–7, and the processed-data folder linked from the report.
 | `docs/` | one protocol note per workflow, linked above |
 | `tests/` | unit and regression tests |
 
-## Data
+## Data availability
 
-- **Norman et al. (2019).** The GEARS dataloader downloads the GEARS-processed data
-  from Harvard Dataverse on first use (`--data-path`).
-- **Replogle et al. (2022) K562 and RPE1.** `scripts/replogle_data.py prepare` builds
-  the paired panel from pinned sources. Source checksums are in
-  [docs/replogle-data.md](docs/replogle-data.md).
-- **DepMap gene-effect profiles.** These are the processed MORPH matrix
-  (He et al., 2025), aligned by `gears/depmap.py`.
+We use only public, already-processed datasets. Everything we derived from them is in
+this repository or is regenerated deterministically by its scripts.
+
+| Data | Source | Derived files |
+|---|---|---|
+| Norman et al. (2019), K562 CRISPRa | GEARS-processed release, [Harvard Dataverse file 6154020](https://dataverse.harvard.edu/api/access/datafile/6154020) (downloaded by the GEARS dataloader) | five pair splits and control assignments in `splits/norman/` |
+| Replogle et al. (2022), K562 and RPE1 essential CRISPRi | GEARS-processed releases, Harvard Dataverse files [7458695](https://dataverse.harvard.edu/api/access/datafile/7458695) (K562) and [7458694](https://dataverse.harvard.edu/api/access/datafile/7458694) (RPE1), with hashes pinned in `configs/replogle_data.json` | paired panel and five target splits, rebuilt by `scripts/replogle_data.py prepare` and checked by `verify` (about 5 GB, so not committed) |
+| GO annotations | GEARS `gene2go_all.pkl`, [Harvard Dataverse file 6153417](https://dataverse.harvard.edu/api/access/datafile/6153417) | GO graph built inside each training run |
+| DepMap gene-effect profiles | MORPH processed matrix (He et al., 2025) | fixed 18,610 × 1,100 bundle in [`priors/depmap/`](priors/depmap/README.md), with source and bundle SHA256 |
 
 Downloaded data, runtime outputs and new checkpoints are written outside the
 checkout. Every command takes explicit external paths.
