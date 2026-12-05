@@ -14,6 +14,9 @@ the destination line, with an additional **Copy-effect** baseline. Five splits
 yield 45 neural evaluations and 10 baseline evaluations per partition. Both
 contexts occur in training; transfer does not hold out an entire cell line.
 
+The [DepMap ridge study](replogle-depmap-ridge.md) fits joint-unseen and transfer
+baselines and reuses the scoring endpoints below to compare with published A/B/C.
+
 `configs/replogle_evaluation.json` versions numerical rules. A copied config may
 adjust batch size, device and threads; other numerical changes require a new
 protocol. Defaults are CPU, batch size 128 and four threads. Training seed is 101.

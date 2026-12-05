@@ -44,6 +44,8 @@
   `scripts/replogle_test.py {plan,run,verify,regenerate,summary}` evaluates frozen
   A/B/C checkpoints and transfer Copy-effect, with validation-first testing,
   explicit control-offset correction and matched response/similarity outputs.
+- [Replogle DepMap ridge](docs/replogle-depmap-ridge.md): joint-unseen and transfer
+  baselines, published GEARS comparisons, and reproduction commands.
 - [Norman splits](docs/norman-splits.md): split rules, provenance, file map,
   GEARS integration limits, and portable verify/generate/test commands.
 - `scripts/norman_splits.py verify` audits hashes and reconstructs assignments.
