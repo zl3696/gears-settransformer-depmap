@@ -49,6 +49,9 @@ subset. Model-minus-reference differences are paired by split. Cross-line
 differences also use common-valid targets. The published A/B/C test scores
 predate this baseline. Ridge penalty selection uses the validation split only.
 
+The [joint-unseen result export](../results/replogle/depmap-ridge/joint-unseen/report.md)
+includes the audited comparison and the [four original figure metrics](../results/replogle/depmap-ridge/joint-unseen/original-metrics/README.md).
+
 ## Commands from any directory
 
 Set these paths to the existing checkout, environment, and runtime inputs:

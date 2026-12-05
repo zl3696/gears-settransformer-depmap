@@ -1,0 +1,131 @@
+split_seed,population,model,scope,metric,value,targets
+1,all targets,A,K562,response_pearson,0.34457522095610843,126
+1,all targets,A,RPE1,response_pearson,0.7255857838839114,126
+1,all targets,A,cross_line,response_difference_mse,0.02752011419525812,126
+1,all targets,A,cross_line,similarity_mae,0.6459923273725179,126
+1,all targets,B,K562,response_pearson,0.3822902678942584,126
+1,all targets,B,RPE1,response_pearson,0.7233400536836453,126
+1,all targets,B,cross_line,response_difference_mse,0.01647348641362264,126
+1,all targets,B,cross_line,similarity_mae,0.482152834237549,126
+1,all targets,C,K562,response_pearson,0.36885337519028183,126
+1,all targets,C,RPE1,response_pearson,0.7425735265754548,126
+1,all targets,C,cross_line,response_difference_mse,0.01637915994743479,126
+1,all targets,C,cross_line,similarity_mae,0.3906435973952147,126
+1,all targets,DepMap ridge,K562,response_pearson,0.48595282347773056,126
+1,all targets,DepMap ridge,RPE1,response_pearson,0.7813981894429181,126
+1,all targets,DepMap ridge,cross_line,response_difference_mse,0.013819027350459718,126
+1,all targets,DepMap ridge,cross_line,similarity_mae,0.17013802596599642,126
+1,DepMap matched,A,cross_line,response_difference_mse,0.027521969333218557,125
+1,DepMap matched,A,cross_line,similarity_mae,0.6454100472390598,125
+1,DepMap matched,B,cross_line,response_difference_mse,0.01648256089940468,125
+1,DepMap matched,B,cross_line,similarity_mae,0.48178681260734024,125
+1,DepMap matched,C,cross_line,response_difference_mse,0.016380838094950695,125
+1,DepMap matched,C,cross_line,similarity_mae,0.38992366764973346,125
+1,DepMap matched,DepMap ridge,K562,response_pearson,0.4875370158384305,125
+1,DepMap matched,DepMap ridge,RPE1,response_pearson,0.7812135660262075,125
+1,DepMap matched,DepMap ridge,cross_line,response_difference_mse,0.013827827901000556,125
+1,DepMap matched,DepMap ridge,cross_line,similarity_mae,0.16853690967398363,125
+2,all targets,A,K562,response_pearson,0.36522176282819985,126
+2,all targets,A,RPE1,response_pearson,0.7486489072807911,126
+2,all targets,A,cross_line,response_difference_mse,0.027490612374575556,126
+2,all targets,A,cross_line,similarity_mae,0.6370118512563607,126
+2,all targets,B,K562,response_pearson,0.457865697741234,126
+2,all targets,B,RPE1,response_pearson,0.7642138340157483,126
+2,all targets,B,cross_line,response_difference_mse,0.014515062512318324,126
+2,all targets,B,cross_line,similarity_mae,0.3436927279259553,126
+2,all targets,C,K562,response_pearson,0.38701557941845777,126
+2,all targets,C,RPE1,response_pearson,0.7239143205003996,126
+2,all targets,C,cross_line,response_difference_mse,0.017296014005426928,126
+2,all targets,C,cross_line,similarity_mae,0.393818928271144,126
+2,all targets,DepMap ridge,K562,response_pearson,0.4967824503941742,126
+2,all targets,DepMap ridge,RPE1,response_pearson,0.7752890695867556,126
+2,all targets,DepMap ridge,cross_line,response_difference_mse,0.01357936614689455,126
+2,all targets,DepMap ridge,cross_line,similarity_mae,0.1588501628766095,126
+2,DepMap matched,A,cross_line,response_difference_mse,0.027503442317805854,124
+2,DepMap matched,A,cross_line,similarity_mae,0.6368996834797293,124
+2,DepMap matched,B,cross_line,response_difference_mse,0.014494718066106513,124
+2,DepMap matched,B,cross_line,similarity_mae,0.3438578434340381,124
+2,DepMap matched,C,cross_line,response_difference_mse,0.017281450130697932,124
+2,DepMap matched,C,cross_line,similarity_mae,0.3927820269634385,124
+2,DepMap matched,DepMap ridge,K562,response_pearson,0.49849062384890036,124
+2,DepMap matched,DepMap ridge,RPE1,response_pearson,0.7758945986829989,124
+2,DepMap matched,DepMap ridge,cross_line,response_difference_mse,0.013552589444961443,124
+2,DepMap matched,DepMap ridge,cross_line,similarity_mae,0.15659772044540834,124
+3,all targets,A,K562,response_pearson,0.3367825447936872,126
+3,all targets,A,RPE1,response_pearson,0.7035196150957991,126
+3,all targets,A,cross_line,response_difference_mse,0.02784962331666133,126
+3,all targets,A,cross_line,similarity_mae,0.6603343143865484,126
+3,all targets,B,K562,response_pearson,0.4406130490754415,126
+3,all targets,B,RPE1,response_pearson,0.7290691065702252,126
+3,all targets,B,cross_line,response_difference_mse,0.014715017973585962,126
+3,all targets,B,cross_line,similarity_mae,0.36045916510793075,126
+3,all targets,C,K562,response_pearson,0.3455015300433745,126
+3,all targets,C,RPE1,response_pearson,0.7013738484578796,126
+3,all targets,C,cross_line,response_difference_mse,0.016601765768258576,126
+3,all targets,C,cross_line,similarity_mae,0.5037753864715837,126
+3,all targets,DepMap ridge,K562,response_pearson,0.45115246876166837,126
+3,all targets,DepMap ridge,RPE1,response_pearson,0.7308103485017089,126
+3,all targets,DepMap ridge,cross_line,response_difference_mse,0.014669127400658767,126
+3,all targets,DepMap ridge,cross_line,similarity_mae,0.16780532720270208,126
+3,DepMap matched,A,cross_line,response_difference_mse,0.027579989047798282,124
+3,DepMap matched,A,cross_line,similarity_mae,0.6602795377277474,124
+3,DepMap matched,B,cross_line,response_difference_mse,0.014671945075479056,124
+3,DepMap matched,B,cross_line,similarity_mae,0.3606670465613969,124
+3,DepMap matched,C,cross_line,response_difference_mse,0.01650408856725078,124
+3,DepMap matched,C,cross_line,similarity_mae,0.5032908178474508,124
+3,DepMap matched,DepMap ridge,K562,response_pearson,0.4519653294915585,124
+3,DepMap matched,DepMap ridge,RPE1,response_pearson,0.7291154776095246,124
+3,DepMap matched,DepMap ridge,cross_line,response_difference_mse,0.014584997280385311,124
+3,DepMap matched,DepMap ridge,cross_line,similarity_mae,0.16548487143622892,124
+4,all targets,A,K562,response_pearson,0.3437111596171017,126
+4,all targets,A,RPE1,response_pearson,0.7144453387861113,126
+4,all targets,A,cross_line,response_difference_mse,0.02751488453156826,126
+4,all targets,A,cross_line,similarity_mae,0.6669312833099964,126
+4,all targets,B,K562,response_pearson,0.3992996157980259,126
+4,all targets,B,RPE1,response_pearson,0.7181744426396339,126
+4,all targets,B,cross_line,response_difference_mse,0.01731348877787666,126
+4,all targets,B,cross_line,similarity_mae,0.4150504285382274,126
+4,all targets,C,K562,response_pearson,0.37904825017400606,126
+4,all targets,C,RPE1,response_pearson,0.7050352468249885,126
+4,all targets,C,cross_line,response_difference_mse,0.01646710723613997,126
+4,all targets,C,cross_line,similarity_mae,0.40805837650925686,126
+4,all targets,DepMap ridge,K562,response_pearson,0.4734710315248542,126
+4,all targets,DepMap ridge,RPE1,response_pearson,0.7409093050757903,126
+4,all targets,DepMap ridge,cross_line,response_difference_mse,0.014428170818976585,126
+4,all targets,DepMap ridge,cross_line,similarity_mae,0.16426573428652025,126
+4,DepMap matched,A,cross_line,response_difference_mse,0.02751488453156826,126
+4,DepMap matched,A,cross_line,similarity_mae,0.6669312833099964,126
+4,DepMap matched,B,cross_line,response_difference_mse,0.01731348877787666,126
+4,DepMap matched,B,cross_line,similarity_mae,0.4150504285382274,126
+4,DepMap matched,C,cross_line,response_difference_mse,0.01646710723613997,126
+4,DepMap matched,C,cross_line,similarity_mae,0.40805837650925686,126
+4,DepMap matched,DepMap ridge,K562,response_pearson,0.4734710315248542,126
+4,DepMap matched,DepMap ridge,RPE1,response_pearson,0.7409093050757903,126
+4,DepMap matched,DepMap ridge,cross_line,response_difference_mse,0.014428170818976585,126
+4,DepMap matched,DepMap ridge,cross_line,similarity_mae,0.16426573428652025,126
+5,all targets,A,K562,response_pearson,0.33129177315693276,126
+5,all targets,A,RPE1,response_pearson,0.7127231399701626,126
+5,all targets,A,cross_line,response_difference_mse,0.027828432658953538,126
+5,all targets,A,cross_line,similarity_mae,0.640147630029485,126
+5,all targets,B,K562,response_pearson,0.40679600820522765,126
+5,all targets,B,RPE1,response_pearson,0.713226834912583,126
+5,all targets,B,cross_line,response_difference_mse,0.01677480011077836,126
+5,all targets,B,cross_line,similarity_mae,0.4045603039287822,126
+5,all targets,C,K562,response_pearson,0.3828238533400405,126
+5,all targets,C,RPE1,response_pearson,0.7142496926815982,126
+5,all targets,C,cross_line,response_difference_mse,0.016471189177779667,126
+5,all targets,C,cross_line,similarity_mae,0.4516103597433677,126
+5,all targets,DepMap ridge,K562,response_pearson,0.49433722961021054,126
+5,all targets,DepMap ridge,RPE1,response_pearson,0.7491975715547678,126
+5,all targets,DepMap ridge,cross_line,response_difference_mse,0.014259732851660755,126
+5,all targets,DepMap ridge,cross_line,similarity_mae,0.14994697585893466,126
+5,DepMap matched,A,cross_line,response_difference_mse,0.027558456614133604,124
+5,DepMap matched,A,cross_line,similarity_mae,0.6397672616875056,124
+5,DepMap matched,B,cross_line,response_difference_mse,0.016707687871143413,124
+5,DepMap matched,B,cross_line,similarity_mae,0.40443374863805076,124
+5,DepMap matched,C,cross_line,response_difference_mse,0.016254166962170545,124
+5,DepMap matched,C,cross_line,similarity_mae,0.4504628788868045,124
+5,DepMap matched,DepMap ridge,K562,response_pearson,0.4962629345866886,124
+5,DepMap matched,DepMap ridge,RPE1,response_pearson,0.7478374413471632,124
+5,DepMap matched,DepMap ridge,cross_line,response_difference_mse,0.014157298277273835,124
+5,DepMap matched,DepMap ridge,cross_line,similarity_mae,0.14723957587357808,124
