@@ -1,0 +1,234 @@
+{
+  "artifact_sha256": {
+    "nonadditivity_summary.csv": "0cf8d504a24399884cf30e4efa83039a57359997b02005d2b5b095fbe115226e",
+    "norman_metric_summary.csv": "e44f2309ce4f6d7f920245d42f3d5edd78c945aa1a3739afd037a731a6b7c9ed",
+    "pair_scores.csv": "20364b778173983d52d06e35752d025649d8a1ef62adc486ad48f2ce52b46cc8",
+    "selected_de_genes.csv": "bfdc8e81f3f919675924ddaf5106d19ba70acf51b4c050edf90495d7dd423e96",
+    "split_scores.csv": "7b8ae1f4cd1aa0f3d74c9412a5e67555b00602c871560fafdf84c2cd6e3c0c21"
+  },
+  "corrected_protocol_sha256": "c6ae542bc7d792949641dfed4e5e994008af927589cac4dc621ffeef870bbfc2",
+  "expression_genes": 5045,
+  "input": "Previously evaluated condition-mean predictions and observed means on the processed Norman X scale.",
+  "inputs": [
+    {
+      "model": "additive",
+      "runtime_summary": "outputs/norman-additive-evaluation/seed_1/test/summary.json",
+      "scoring_inputs_sha256": "fca3ed654c976afabfd124ea1c084a4643e50b8065eb0486bac0897d950a089a",
+      "split_seed": 1,
+      "summary_sha256": "21af062f26d2e245c94b0608a16befc97f5059a70a3b39305f2497154c4bac02"
+    },
+    {
+      "model": "linear",
+      "runtime_summary": "outputs/norman-linear-evaluation/seed_1/test/summary.json",
+      "scoring_inputs_sha256": "6de24e19549a98cc8ec0d1a609b9c50523d5ebd8ff3646448ae9249f1726e637",
+      "split_seed": 1,
+      "summary_sha256": "ad256b1897afd40de752d8b2ad28d29b60c525d71924309503db40f8461f29e2"
+    },
+    {
+      "model": "gears",
+      "runtime_summary": "outputs/norman-corrected-neural-test/gears_split1_train101/summary.json",
+      "scoring_inputs_sha256": "95ce5f3d58fa993c92d20bc878e851198b03ab93aaa4db512ac34845a67ee4a5",
+      "split_seed": 1,
+      "summary_sha256": "9aacf74d348302897519fa30459ce6544fcc984a8bae6384df4a2b69bb202097"
+    },
+    {
+      "model": "gears_set_transformer",
+      "runtime_summary": "outputs/norman-corrected-neural-test/gears_set_transformer_split1_train101/summary.json",
+      "scoring_inputs_sha256": "3c1d8fc96d5279d5dff5a3f2a84dceec8b00f0de60b0bc536e14ebac68fdc2c1",
+      "split_seed": 1,
+      "summary_sha256": "95eab09313224a4ecd8fae066d43567f04eee4f0001b265f2be1aaaacdaae0e1"
+    },
+    {
+      "model": "gears_residual_set_transformer",
+      "runtime_summary": "outputs/norman-corrected-neural-test/gears_residual_set_transformer_split1_train101/summary.json",
+      "scoring_inputs_sha256": "1d791ecdb7feaaea2f8eced055a27969847b85ef89cc9dd3748fd055bb607f29",
+      "split_seed": 1,
+      "summary_sha256": "de8654af2271bcb49bd304ebdf91c243f317a95582a8335bb2d8cf7ed5e8c282"
+    },
+    {
+      "model": "additive",
+      "runtime_summary": "outputs/norman-additive-evaluation/seed_2/test/summary.json",
+      "scoring_inputs_sha256": "b41fe1242f9b1735a9ef061e74da23d70c1347b3ba88fc3f4a3d92a132c15c6f",
+      "split_seed": 2,
+      "summary_sha256": "1d00ceeb39b35e4c3407bd473a15fb3b78f901af05a4e0fd0c5fb2d2c37e1497"
+    },
+    {
+      "model": "linear",
+      "runtime_summary": "outputs/norman-linear-evaluation/seed_2/test/summary.json",
+      "scoring_inputs_sha256": "f3d1c7f7f877ac4f7f39c8f824fc71050a2d80a74808aa4f81acf16278a3d26e",
+      "split_seed": 2,
+      "summary_sha256": "79b0a8fe4018e80930f130d7cbce1d4923185aaf1fc614b4932820ff5ce78f5d"
+    },
+    {
+      "model": "gears",
+      "runtime_summary": "outputs/norman-corrected-neural-test/gears_split2_train101/summary.json",
+      "scoring_inputs_sha256": "971423dea8458682b97150294e3acd8886b59f25013bcb6ec183ae3d465fd8d2",
+      "split_seed": 2,
+      "summary_sha256": "da6a492a3d4527cb1e9138766176a1ab1da333f06ccddc19bc2df18d73d071bc"
+    },
+    {
+      "model": "gears_set_transformer",
+      "runtime_summary": "outputs/norman-corrected-neural-test/gears_set_transformer_split2_train101/summary.json",
+      "scoring_inputs_sha256": "12fe5ca27fd46ab53035847d0737df21c8cf878b28290776693340f2c733343a",
+      "split_seed": 2,
+      "summary_sha256": "a91a43f8d6c5a9fb26864817f7d1536edf36801303330b2193004ca0aa0eaaf1"
+    },
+    {
+      "model": "gears_residual_set_transformer",
+      "runtime_summary": "outputs/norman-corrected-neural-test/gears_residual_set_transformer_split2_train101/summary.json",
+      "scoring_inputs_sha256": "ba62da58ffe215f2ab30a0315fbbd164235881280462be8218042cc4a26fae71",
+      "split_seed": 2,
+      "summary_sha256": "18e1b3afd353d98ca8d0dc7eba320ea20b2f39ca4b6a3baf467ac2a817f3c222"
+    },
+    {
+      "model": "additive",
+      "runtime_summary": "outputs/norman-additive-evaluation/seed_3/test/summary.json",
+      "scoring_inputs_sha256": "8edcfebff0b71876ba93ff1e7c480765c59649a130531a5f5eb2e4f33eec828c",
+      "split_seed": 3,
+      "summary_sha256": "1c41d6bfa8df9553647deb888cb26739de207fd77b62e92e3fe718ee2b94ae70"
+    },
+    {
+      "model": "linear",
+      "runtime_summary": "outputs/norman-linear-evaluation/seed_3/test/summary.json",
+      "scoring_inputs_sha256": "8cc281c08e5b1bdb0a0cf710d10a6d78ec2149c966bbb61d30bbabeaebb86af3",
+      "split_seed": 3,
+      "summary_sha256": "795d1e7a4c90d24778f21af16ea054603545e11ace9b0b00ab6a05666a1843b4"
+    },
+    {
+      "model": "gears",
+      "runtime_summary": "outputs/norman-corrected-neural-test/gears_split3_train101/summary.json",
+      "scoring_inputs_sha256": "dcf55417757d346bd437d37bd1c1d73d98869892234159987ce0f0e702e7dea7",
+      "split_seed": 3,
+      "summary_sha256": "b76a63c346f598ef97fe8abdeef0cc070ed78348e5b4cce6971a9480eea7f8ac"
+    },
+    {
+      "model": "gears_set_transformer",
+      "runtime_summary": "outputs/norman-corrected-neural-test/gears_set_transformer_split3_train101/summary.json",
+      "scoring_inputs_sha256": "01cc3ddbf4a88034689127592decda049007d312a863b7b71d791ea2357c1e50",
+      "split_seed": 3,
+      "summary_sha256": "48f27cca3422f7e9e9a66201ea94e408487ec844d3c4b999dad8e13b6f9cce34"
+    },
+    {
+      "model": "gears_residual_set_transformer",
+      "runtime_summary": "outputs/norman-corrected-neural-test/gears_residual_set_transformer_split3_train101/summary.json",
+      "scoring_inputs_sha256": "57006f29515b4732378e2818a6b3bad7c567085b29ad8f787147f6eae5ebd589",
+      "split_seed": 3,
+      "summary_sha256": "324728cccd4f2f2fd8a931daffe79bedd5c640832776a59715d617fe3db2ea34"
+    },
+    {
+      "model": "additive",
+      "runtime_summary": "outputs/norman-additive-evaluation/seed_4/test/summary.json",
+      "scoring_inputs_sha256": "a19cf723c2e4e0a0f76cf6e596d73d0c69d32fc20755e25c2c3927cdd15b33af",
+      "split_seed": 4,
+      "summary_sha256": "d2572f25caa32121d1dda3d7556d774604c5c31a019615b438cd5b3fcbae1cc6"
+    },
+    {
+      "model": "linear",
+      "runtime_summary": "outputs/norman-linear-evaluation/seed_4/test/summary.json",
+      "scoring_inputs_sha256": "8fb736a3db23a7cd61ee6962d0338d42d41a56842108e6e9a8abe1127b6f2771",
+      "split_seed": 4,
+      "summary_sha256": "fcf3196e7d00c7c7ecfd547670032a67d9d7b90656ec62e6d6d04b9afa761610"
+    },
+    {
+      "model": "gears",
+      "runtime_summary": "outputs/norman-corrected-neural-test/gears_split4_train101/summary.json",
+      "scoring_inputs_sha256": "4821a763b8d9120e63a28f405334d434e678da41c8092ba9a4991c5c4dab85bc",
+      "split_seed": 4,
+      "summary_sha256": "60f5caee54d0384b30c3f758a30b495f5d584252893d8c1feea64484f23b64a1"
+    },
+    {
+      "model": "gears_set_transformer",
+      "runtime_summary": "outputs/norman-corrected-neural-test/gears_set_transformer_split4_train101/summary.json",
+      "scoring_inputs_sha256": "de86a5baec2253549dd0ad8c5f4da4a42c757ae58e605b4a6af39093435dba55",
+      "split_seed": 4,
+      "summary_sha256": "49f564eb3d19b3799aa61383065b823900d34e572ddff7fc2821b3e0e00cb997"
+    },
+    {
+      "model": "gears_residual_set_transformer",
+      "runtime_summary": "outputs/norman-corrected-neural-test/gears_residual_set_transformer_split4_train101/summary.json",
+      "scoring_inputs_sha256": "63f976bdf705da407f295c3b86c5f4620b19e2280cc2b0c31760935436af711a",
+      "split_seed": 4,
+      "summary_sha256": "9c96fabb8804a224de84604f2e33e4199252cf4d98fd3e585fca8e9591c4c530"
+    },
+    {
+      "model": "additive",
+      "runtime_summary": "outputs/norman-additive-evaluation/seed_5/test/summary.json",
+      "scoring_inputs_sha256": "8d3efa8d75f83230140fe5d30425e65ae80dd6b71aa0948bec17549630536111",
+      "split_seed": 5,
+      "summary_sha256": "ae9a3c21853b2f19a53ab857c975b3959f0507376dc2660f23c888dd3a047b57"
+    },
+    {
+      "model": "linear",
+      "runtime_summary": "outputs/norman-linear-evaluation/seed_5/test/summary.json",
+      "scoring_inputs_sha256": "2e3d0f6fbbcf6e44209492f8a682432784e972620fca3da1b443ec383e68d2c3",
+      "split_seed": 5,
+      "summary_sha256": "ce45880cb04b25ff062f4aac99d5959bfae31b774bcf95bf120cbf228294da75"
+    },
+    {
+      "model": "gears",
+      "runtime_summary": "outputs/norman-corrected-neural-test/gears_split5_train101/summary.json",
+      "scoring_inputs_sha256": "0dc429eee246d0020912c0e26d6e639e759929d302b8212144ea37ccb8a88336",
+      "split_seed": 5,
+      "summary_sha256": "34ca1f5abc9d762b255de0886d9e0e652008a6bb38570195b1eaf11e0d1d32bb"
+    },
+    {
+      "model": "gears_set_transformer",
+      "runtime_summary": "outputs/norman-corrected-neural-test/gears_set_transformer_split5_train101/summary.json",
+      "scoring_inputs_sha256": "f68704047776fd6a2ac0e21bdb7e20b88bdaf5b15b30e61269d186cce4bec56c",
+      "split_seed": 5,
+      "summary_sha256": "db44da325486ed02ac7f5339887634287b6eaf17848987428deefeed8c1ba4da"
+    },
+    {
+      "model": "gears_residual_set_transformer",
+      "runtime_summary": "outputs/norman-corrected-neural-test/gears_residual_set_transformer_split5_train101/summary.json",
+      "scoring_inputs_sha256": "0f664deec3f3eada0198179f14bcd1552137500cab390b7faff85cc51543ffa0",
+      "split_seed": 5,
+      "summary_sha256": "40fc1b418a04231c145670b68323887a3348d1db992caa4475f6953801d926e9"
+    }
+  ],
+  "max_all_gene_mse_difference_from_historical_pair_score": 0.0,
+  "mean_top_20_overlap_count_with_historical_de_list": 11.584615384615384,
+  "metrics": {
+    "aggregation": "Equal weight per pair in a split. Mean and sample SD across five splits. Spearman is computed once per split.",
+    "all_gene_mse": "MSE across the 5,045 genes.",
+    "de_mse": "MSE on the 20 genes with the largest absolute observed change from control, breaking ties in frozen gene-axis order.",
+    "pearson_delta": "Within each test pair, Pearson across genes between prediction minus the shared training-control mean and observed mean minus the same control mean.",
+    "residual_spearman": "Within each split, Spearman across all 26 pairs between the RMS of observed minus additive and the RMS of predicted minus additive. A constant input yields an undefined value.",
+    "strong_residual_mean_mse_gain": "Mean all-gene additive MSE minus model MSE across the seven pairs with largest observed residual RMS per split, breaking ties by canonical pair name. A win is strictly positive."
+  },
+  "model_split_evaluations": 25,
+  "model_split_pair_evaluations": 650,
+  "prior_outcome_exposure": "The five test panels overlap and have been scored previously. The seven-pair subset is exploratory and uses measured test outcomes.",
+  "source_h5ad_sha256": "23ffb0fac6a847ff927cf7509d80d85052bfefbfb97610786a2dafaaefa0b6a0",
+  "split_bundle_sha256": "e1e90cbac40b2ea90695b761af5c5f4103baf00ff6380dcd0e3571c65891ec34",
+  "split_seeds": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "status": "passed",
+  "strong_residual_pairs_per_split": 7,
+  "test_pairs_per_split": 26,
+  "training_control_cells": 7353,
+  "training_means_sha256": "25147e81b51df335fe11d8a5d8d11f1965154d02f73fc439bbb24dea875f972e",
+  "undefined_pearson_delta_count": 0,
+  "unique_strong_residual_pairs": 27,
+  "unique_test_cells": 22779,
+  "unique_test_pairs": 88,
+  "verification": [
+    "Frozen manifests and all saved scoring artifact hashes match the committed input bundles.",
+    "Exact test cells, observed means, ordered genes and test conditions match across models.",
+    "Additive pair predictions regenerate exactly from the training single and control means.",
+    "Linear predictions match the archived fitted prediction arrays exactly.",
+    "Neural condition means equal the saved prediction sums divided by test cell counts.",
+    "Independent Pearson, Spearman, MSE and top-gene calculations match.",
+    "All-gene MSE equals model residual MSE and matches the historical pair and split outputs."
+  ],
+  "versions": {
+    "numpy": "1.26.4",
+    "python": "3.12.16",
+    "scipy": "1.14.1"
+  }
+}
