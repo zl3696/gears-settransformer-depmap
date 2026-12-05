@@ -1,0 +1,81 @@
+model,scope,metric,split_seed,value
+A,overall,mse_de,1,0.1195277075069793
+A,overall,mse_de,2,0.12159887072662659
+A,overall,mse_de,3,0.15338982086447178
+A,overall,mse_de,4,0.13472856408682166
+A,overall,mse_de,5,0.125807129802956
+B,overall,mse_de,1,0.1039886198811368
+B,overall,mse_de,2,0.1137577747056789
+B,overall,mse_de,3,0.13555062699351444
+B,overall,mse_de,4,0.12164586472680566
+B,overall,mse_de,5,0.10450710556434767
+C,overall,mse_de,1,0.10901147397977803
+C,overall,mse_de,2,0.1027537746227343
+C,overall,mse_de,3,0.13453154829735325
+C,overall,mse_de,4,0.1250626416772617
+C,overall,mse_de,5,0.12059863980810703
+DepMap ridge,overall,mse_de,1,0.0799355084599271
+DepMap ridge,overall,mse_de,2,0.08021729464609209
+DepMap ridge,overall,mse_de,3,0.107194283057154
+DepMap ridge,overall,mse_de,4,0.09245896186826069
+DepMap ridge,overall,mse_de,5,0.08428144357900097
+A,overall,response_pearson,1,0.5350805024200099
+A,overall,response_pearson,2,0.5569353350544954
+A,overall,response_pearson,3,0.5201510799447431
+A,overall,response_pearson,4,0.5290782492016065
+A,overall,response_pearson,5,0.5220074565635476
+B,overall,response_pearson,1,0.5528151607889519
+B,overall,response_pearson,2,0.6110397658784912
+B,overall,response_pearson,3,0.5848410778228333
+B,overall,response_pearson,4,0.55873702921883
+B,overall,response_pearson,5,0.5600114215589054
+C,overall,response_pearson,1,0.5557134508828683
+C,overall,response_pearson,2,0.5554649499594286
+C,overall,response_pearson,3,0.5234376892506271
+C,overall,response_pearson,4,0.5420417484994973
+C,overall,response_pearson,5,0.5485367730108194
+DepMap ridge,overall,response_pearson,1,0.6336755064603243
+DepMap ridge,overall,response_pearson,2,0.6360357599904649
+DepMap ridge,overall,response_pearson,3,0.5909814086316887
+DepMap ridge,overall,response_pearson,4,0.6071901683003222
+DepMap ridge,overall,response_pearson,5,0.6217674005824891
+A,cross_line,similarity_mae,1,0.6459923273725179
+A,cross_line,similarity_mae,2,0.6370118512563607
+A,cross_line,similarity_mae,3,0.6603343143865484
+A,cross_line,similarity_mae,4,0.6669312833099964
+A,cross_line,similarity_mae,5,0.640147630029485
+B,cross_line,similarity_mae,1,0.482152834237549
+B,cross_line,similarity_mae,2,0.3436927279259553
+B,cross_line,similarity_mae,3,0.36045916510793075
+B,cross_line,similarity_mae,4,0.4150504285382274
+B,cross_line,similarity_mae,5,0.4045603039287822
+C,cross_line,similarity_mae,1,0.3906435973952147
+C,cross_line,similarity_mae,2,0.393818928271144
+C,cross_line,similarity_mae,3,0.5037753864715837
+C,cross_line,similarity_mae,4,0.40805837650925686
+C,cross_line,similarity_mae,5,0.4516103597433677
+DepMap ridge,cross_line,similarity_mae,1,0.17013802596599642
+DepMap ridge,cross_line,similarity_mae,2,0.1588501628766095
+DepMap ridge,cross_line,similarity_mae,3,0.16780532720270208
+DepMap ridge,cross_line,similarity_mae,4,0.16426573428652025
+DepMap ridge,cross_line,similarity_mae,5,0.14994697585893466
+A,overall,pearson_de,1,0.8796286034293579
+A,overall,pearson_de,2,0.8600434885966821
+A,overall,pearson_de,3,0.8448837348459477
+A,overall,pearson_de,4,0.8418860636375658
+A,overall,pearson_de,5,0.8423193013142847
+B,overall,pearson_de,1,0.8574372113355264
+B,overall,pearson_de,2,0.8551377621416267
+B,overall,pearson_de,3,0.8473441637664066
+B,overall,pearson_de,4,0.8406748195673863
+B,overall,pearson_de,5,0.8196961682203949
+C,overall,pearson_de,1,0.8556932907508126
+C,overall,pearson_de,2,0.8410494196543129
+C,overall,pearson_de,3,0.8349837371550721
+C,overall,pearson_de,4,0.827868298810083
+C,overall,pearson_de,5,0.8244944722579464
+DepMap ridge,overall,pearson_de,1,0.8924917250445568
+DepMap ridge,overall,pearson_de,2,0.8694894126564425
+DepMap ridge,overall,pearson_de,3,0.8532097982611359
+DepMap ridge,overall,pearson_de,4,0.8419647898809726
+DepMap ridge,overall,pearson_de,5,0.8481561095430205
