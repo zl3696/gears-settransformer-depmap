@@ -101,12 +101,16 @@ def main():
     parser.add_argument("--output-root", type=Path, required=True, help="Directory that planned output paths are relative to")
     parser.add_argument("--device", default="cuda")
     parser.add_argument("--test", action="store_true", help="Also evaluate the selected checkpoint on the test set")
+    parser.add_argument("--protocol", type=Path, default=PROTOCOL,
+                        help="Training protocol JSON inside the checkout (default: configs/norman_training.json)")
     args = parser.parse_args()
 
     output_root = args.output_root.resolve()
     require(not output_root.is_relative_to(REPOSITORY), "Outputs must be outside the source checkout")
     require(not args.data_path.resolve().is_relative_to(REPOSITORY), "Data must be outside the source checkout")
-    protocol = json.loads(PROTOCOL.read_text())
+    protocol_path = args.protocol.resolve()
+    require(protocol_path.is_relative_to(REPOSITORY), "Training protocol must be a committed file in the checkout")
+    protocol = json.loads(protocol_path.read_text())
     split_dir = REPOSITORY / protocol["split_dir"]
     run_plan = REPOSITORY / protocol["run_plan"]
     run = planned_run(run_plan, args.run_id)
@@ -133,8 +137,10 @@ def main():
                            G_go=graphs["go"]["edge_index"],
                            G_go_weight=graphs["go"]["edge_weight"])
     training = protocol["training"]
+    # Only versioned protocols name a schedule; the original protocol keeps GEARS's built-in 0.5.
+    schedule = {"scheduler_gamma": training["scheduler_gamma"]} if "scheduler_gamma" in training else {}
     model.train(epochs=training["epochs"], lr=training["lr"], weight_decay=training["weight_decay"],
-                selection_metric=protocol["checkpoint_selection"]["metric"], run_test=args.test)
+                selection_metric=protocol["checkpoint_selection"]["metric"], run_test=args.test, **schedule)
 
     require(model.best_epoch is not None, "No epoch produced a finite validation metric")
     run_dir.mkdir(parents=True)
@@ -145,9 +151,10 @@ def main():
                "pert_agg": model.config["pert_agg"],
                "coexpression_batching": model.config["coexpression_batching"],
                "run_plan_sha256": file_sha256(run_plan),
-               "protocol_sha256": file_sha256(PROTOCOL), "split_bundle_sha256": protocol["split_bundle_sha256"],
+               "protocol_sha256": file_sha256(protocol_path), "split_bundle_sha256": protocol["split_bundle_sha256"],
                "graph_sha256": {name: graphs[name]["sha256"] for name in ("coexpress", "go")},
                "coexpression_fit_cells": graphs["fit_cells"],
+               "scheduler_gamma": training.get("scheduler_gamma", 0.5),
                "selection_metric": protocol["checkpoint_selection"]["metric"], "best_epoch": model.best_epoch,
                "selected_validation": selected, "validation_history": model.val_history,
                "test_evaluated": args.test, "checkpoint_files": ["config.pkl", "model.pt"]}

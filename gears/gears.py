@@ -502,7 +502,8 @@ class GEARS:
               lr = 1e-3,
               weight_decay = 5e-4,
               selection_metric = 'mse_de',
-              run_test = True
+              run_test = True,
+              scheduler_gamma = 0.5
              ):
         """
         Train the model
@@ -520,6 +521,8 @@ class GEARS:
             'mse_de' (original GEARS) or 'normalized_mse_de'
         run_test: bool
             whether to evaluate the best model on the test set after training
+        scheduler_gamma: float
+            per-epoch StepLR learning-rate multiplier; 0.5 is the original GEARS schedule
 
         Returns
         -------
@@ -536,7 +539,7 @@ class GEARS:
         self.model = self.model.to(self.device)
         best_model = deepcopy(self.model)
         optimizer = optim.Adam(self.model.parameters(), lr=lr, weight_decay = weight_decay)
-        scheduler = StepLR(optimizer, step_size=1, gamma=0.5)
+        scheduler = StepLR(optimizer, step_size=1, gamma=scheduler_gamma)
 
         min_val = np.inf
         ctrl_expression = self.ctrl_expression.cpu().numpy()

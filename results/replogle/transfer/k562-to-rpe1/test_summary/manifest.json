@@ -1,0 +1,12 @@
+{
+  "files": {
+    "configuration.json": "e4da82a8e4f15997c8699c166d8144d907faad11d1d86530d8ecd0d524cf5889",
+    "metric_summary.csv": "f7e53662b79c8c62172484054108c6ded0698929ebcd3fd96e37685a430852db",
+    "paired_difference_summary.csv": "8b66a50c55c75ba3deacc69caa2a8136b59de66c4c0f9a0c3aee0838d5fd3838",
+    "paired_per_target_differences.csv": "3c47f686833ac798d4553618b0cdeb57feea85c9e954b1e71d8c4ef90c3f75ed",
+    "paired_split_differences.csv": "91131e8135f9c36b6ed5c0adc1da84b9c1ef1a1441db904f192af6f82316c7cf",
+    "report.md": "8dfeafb38913e92adf397545c60efea75bced25da0b82578d6cc90123e8d11f3",
+    "split_metrics.csv": "a4f3ffbc6b6d41c39d8bfd3219d613fabf4a28e66318ae03f835a9ef60662fd3"
+  },
+  "schema_version": 1
+}

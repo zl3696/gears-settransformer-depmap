@@ -1,0 +1,61 @@
+{
+  "complete_five_split": true,
+  "partition": "test",
+  "protocol": "rpe1_to_k562",
+  "seeds": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "source_sha256": {
+    "configs/replogle_evaluation.json": "c472d3f57970bf2ba6ed47af333139fefeaa4510f3ca466a8a1655b2b30694e5",
+    "gears/depmap.py": "75a659127ee80571b9aa0821192ac16fb8cbdd3ae90e0eba5919cc8c0d89ea78",
+    "gears/inference.py": "744668b54fa05c0493baefad3da6fdccfa658426db5d0519b27a2d3f4f036dd7",
+    "gears/model.py": "b8d10763e2ff98cf518fd56c594c85eece8856c766ea150090e027df4b193992",
+    "gears/replogle_model.py": "8127457fc81c69bf9e5177f0018bc73a6ada5a3431153a11fadf50dfc4bac72e",
+    "scripts/replogle_data/__init__.py": "381db865d247fd6ad2e1be70d7fe61675c81e57078dc9ea188a9dfc8428dd335",
+    "scripts/replogle_data/io.py": "c67fca4d4b3d35547897557794781aadf46691d2cc2aa8c2ef07a9ecb01ccfc1",
+    "scripts/replogle_data/protocol.py": "89a9fcfcf11cb4ae386b0bc000f910bbe694250bf9c51ffca0b6fa4ab50b1659",
+    "scripts/replogle_data/workflow.py": "ad5e0e78f9a90934f9da40d4245109be70d5d4e9090556907f4ce323b62a6afe",
+    "scripts/replogle_evaluation/__init__.py": "b9f64cac32689e6acc31296422d4e46763044693ee1bc2affaaf14f262449725",
+    "scripts/replogle_evaluation/artifacts.py": "81b0af3b2a73cd9e6be5455f5c2e4e901174c7071353eb98a4bf8c4219829e44",
+    "scripts/replogle_evaluation/dataset.py": "86e78d4925c346955fe52da5fa5772af4128f650e823e9a502a826806498c0d5",
+    "scripts/replogle_evaluation/metrics.py": "005c891e6b7772ab8df0e85505034a9d8e3ce41a9bec2f0bc5cdeb0524dbf0c6",
+    "scripts/replogle_evaluation/prediction.py": "c41f5f07b679a44e0999a353cc8128b7e3b4790667a877d01a6f25244925edde",
+    "scripts/replogle_evaluation/summary.py": "cc1bb6ca0d362916546e687372f55ff204e4930bbef0a92cf101b2a69143fc19",
+    "scripts/replogle_evaluation/workflow.py": "997e6dc9f55bef89a9b4d846b34fed5438448bd8f1cbcf4c9b30656d8451927d",
+    "scripts/replogle_test.py": "744678f15f3d97c1145e06a328f4a53c535d169f7d9bb20b6b9b84bc2eac9b79",
+    "scripts/replogle_training/artifacts.py": "2846670b1cd1170d118e51fde0a91ba174bea3429d7d91d34dd272589d64d735",
+    "scripts/replogle_training/dataset.py": "60a3c46302a609d1c58d0f24571c301c79e3ddfda79faad2e76e09d0c83b384d"
+  },
+  "sources": {
+    "runs\\rpe1_to_k562\\seed_1\\A\\test": "e84b361e01f62ab402f4a64af3bdfc448d9979393132e60653cc196b5f2c7ba5",
+    "runs\\rpe1_to_k562\\seed_1\\B\\test": "e7d48fff80ee10601e0a6d2b515b49aa4e2450049b47b883e73c32a98955e324",
+    "runs\\rpe1_to_k562\\seed_1\\C\\test": "5b62163d54a14ca4793a4537dd6fb8c9cf8aa2746d52b0cda30c5573b11c03b6",
+    "runs\\rpe1_to_k562\\seed_1\\Copy-effect\\test": "c0eeb09f318759575fc308a613ad3c351697f8b3893ee61f164e21c44b0a3c7b",
+    "runs\\rpe1_to_k562\\seed_2\\A\\test": "a7cb4a53f12d01a45da1fea6d4e4ad6f7ec0859071945e421a756594413333ae",
+    "runs\\rpe1_to_k562\\seed_2\\B\\test": "10dcc238c289e58b845ef8363f274b133f82f34454c6e1b74cb9ff555ffc8824",
+    "runs\\rpe1_to_k562\\seed_2\\C\\test": "d3a8dbefdcaf1b4f92a40eae77e90c6d70d243edac36a1c64bea39b5da3705b5",
+    "runs\\rpe1_to_k562\\seed_2\\Copy-effect\\test": "ce6e6ec32b932659580ade57ded3da899cb7118209714b44ef45ac4d1f023275",
+    "runs\\rpe1_to_k562\\seed_3\\A\\test": "c38cf6d1bd5ac87bca626bff4ff6b2167748e36082b0f0781bf12c35d81b2d32",
+    "runs\\rpe1_to_k562\\seed_3\\B\\test": "7e141e8b5eb4f8f523285860e2a1e1c915a6d120756d38c35ac4671235388e7f",
+    "runs\\rpe1_to_k562\\seed_3\\C\\test": "6f85ef29473c11dc47b04daf6361a6e85de4c6d4c18b63c06a36319b7b838451",
+    "runs\\rpe1_to_k562\\seed_3\\Copy-effect\\test": "f549f6c72ededdca29d94df3dfd7c74f9de36b19969d7b2b3614aed4e9e24a95",
+    "runs\\rpe1_to_k562\\seed_4\\A\\test": "906d5d800d95018d9b4c995bf6bf13e4f27069eea1ae0c3043d59079861ea56e",
+    "runs\\rpe1_to_k562\\seed_4\\B\\test": "0331881ca32755a6b3004c70a06a38bdfae3ad01daa315a3014ccd8e77864501",
+    "runs\\rpe1_to_k562\\seed_4\\C\\test": "a03650cb22729e822a8073ed99b301224bd3252cb1721bae03b6d186891a54a1",
+    "runs\\rpe1_to_k562\\seed_4\\Copy-effect\\test": "b8ddaa6777f55744d11adf42cc5db5bcc0ae7e97402382c043aa42011950ad81",
+    "runs\\rpe1_to_k562\\seed_5\\A\\test": "9a1725fc3de8e4167ff75efe9cdd49f08bdc8305e848af29de27254deeae2ca2",
+    "runs\\rpe1_to_k562\\seed_5\\B\\test": "ea4271b98a0b6585cf140df68bfe0570010afcf122c1dd0f66dc9d0692869fc5",
+    "runs\\rpe1_to_k562\\seed_5\\C\\test": "be0533a7d84eb54e7bdaaa8a295133b3a0633eb6cec4e0a3d10cc100b4b77ce2",
+    "runs\\rpe1_to_k562\\seed_5\\Copy-effect\\test": "0f0ca99d12e5542fa9b558085f7d4721187137a8de8c3fd7858e3f11d3225bf9"
+  },
+  "variants": [
+    "A",
+    "B",
+    "C",
+    "Copy-effect"
+  ]
+}
