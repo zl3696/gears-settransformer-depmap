@@ -136,7 +136,8 @@ class ModelTests(unittest.TestCase):
     def test_baseline_matches_original_single_cell_and_ignores_context(self):
         baseline = self.model('A')
         torch.manual_seed(101)
-        original = GEARS_Model(self.args).eval()
+        # Same initialization order as ReplogleModel (fusion MLP on the main RNG stream).
+        original = GEARS_Model({**self.args, 'fork_aggregation_rng': False}).eval()
         x = torch.ones(1, 5)
         graph = SimpleNamespace(x=x.reshape(-1, 1), pert_idx=[[0]], batch=torch.zeros(5, dtype=torch.long))
         torch.testing.assert_close(baseline(x, torch.tensor([0]), torch.tensor([0])), original(graph), atol=0, rtol=0)
