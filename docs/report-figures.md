@@ -7,6 +7,30 @@ fresh directory for each run because several stages create exclusive output and
 backup files. Keep source measurements, input decks, and generated files outside
 Git.
 
+## Figures 6 and 7 in the report
+
+`scripts/figures/make_fig6_fig7.py` draws both figures from the committed summaries in
+`results/replogle/depmap-ridge/`. It needs only matplotlib and Arial. Fonts are 9-10 pt
+at the report's 6.5 in text width, and the metric names match Fig. 5 (Pearson delta,
+DE MSE). It replaces the PowerPoint versions from recipes 2 and 3 below, which are kept
+for provenance.
+
+```bash
+python scripts/figures/make_fig6_fig7.py --output-dir /absolute/external/path
+```
+
+## Figure A2 (data overview)
+
+`scripts/figures/make_eda.py` draws cells per perturbation (Norman and Replogle) and the
+K562-RPE1 correlation of measured responses for the 843 shared targets. The correlation
+uses the same definition as `measured_similarity` in the joint-unseen evaluation. It needs
+the external paired panel from `scripts/replogle_data.py prepare` and also writes the
+per-target values to `replogle_target_similarity.csv`.
+
+```bash
+python scripts/figures/make_eda.py --expression /absolute/expression.h5ad --output-dir /absolute/external/path
+```
+
 ## Runtime
 
 Use the Codex bundled Node.js and Python environments with

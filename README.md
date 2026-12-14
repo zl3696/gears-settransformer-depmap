@@ -63,10 +63,11 @@ uses the shared form. See [docs/model-variants.md](docs/model-variants.md).
 | Table A1 initial vs corrected GEARS | `scripts/norman_neural_test.py`, `scripts/norman_corrected_neural_test.py` | `results/norman/corrected-neural/`, [docs/norman-corrected-neural-test.md](docs/norman-corrected-neural-test.md) |
 | Table A2 learning-rate sensitivity | `scripts/norman_lr_sensitivity_test.py`, `configs/norman_training_lr_sensitivity.json` | [docs/norman-lr-sensitivity.md](docs/norman-lr-sensitivity.md) |
 | Replogle training (A/B/C) | `scripts/replogle_train.py`, `configs/replogle_training.json` | [docs/replogle-training.md](docs/replogle-training.md) |
-| Fig. 6 joint prediction | `scripts/replogle_test.py`; plot: `scripts/report_figures/replogle_depmap_ridge/` | [results/replogle/joint-unseen/](results/replogle/joint-unseen/README.md) |
-| Fig. 7 cross-cell-line transfer, Copy-effect | `scripts/replogle_test.py`; plot: `scripts/report_figures/replogle_transfer_ridge/` | [results/replogle/transfer/](results/replogle/transfer/README.md) |
+| Fig. 6 joint prediction | `scripts/replogle_test.py`; plot: `scripts/figures/make_fig6_fig7.py` | [results/replogle/joint-unseen/](results/replogle/joint-unseen/README.md) |
+| Fig. 7 cross-cell-line transfer, Copy-effect | `scripts/replogle_test.py`; plot: `scripts/figures/make_fig6_fig7.py` | [results/replogle/transfer/](results/replogle/transfer/README.md) |
 | DepMap ridge baseline (Fig. 6 and 7) | `scripts/replogle_depmap_ridge.py`, `scripts/replogle_depmap_transfer.py`, `scripts/replogle_ridge/` | [joint-unseen](results/replogle/depmap-ridge/joint-unseen/report.md) and [transfer](results/replogle/depmap-ridge/transfer/report.md) reports, [docs/replogle-depmap-ridge.md](docs/replogle-depmap-ridge.md) |
 | Fig. A1 cross-line similarity and MAE | `scripts/replogle_test.py`; plot: `scripts/report_figures/replogle_similarity/` | [results/replogle/joint-unseen/](results/replogle/joint-unseen/README.md) |
+| Fig. A2 data overview (cells per perturbation, K562–RPE1 response correlation) | `scripts/figures/make_eda.py` | `splits/norman/conditions.csv`; paired Replogle panel ([docs/replogle-data.md](docs/replogle-data.md)) |
 
 The figure recipes in `scripts/report_figures/` are documented in
 [docs/report-figures.md](docs/report-figures.md).
@@ -81,7 +82,7 @@ The figure recipes in `scripts/report_figures/` are documented in
 | `configs/` | training protocols, run plans and pinned test configurations for both datasets |
 | `scripts/norman_*` | Norman training, baselines, test scoring, delta metrics and LR sensitivity |
 | `scripts/replogle_*` | Replogle data preparation (`prepare`, `verify`, `export`), training (`train`, `plan`), evaluation (`plan`, `run`, `verify`, `summary`) and the DepMap ridge baseline |
-| `scripts/figures/`, `scripts/report_figures/` | figure scripts (Fig. 1; Fig. 5–7 and A1) |
+| `scripts/figures/`, `scripts/report_figures/` | figure scripts (Fig. 1, 6, 7 and A2; Fig. 5 and A1) |
 | `results/norman/` | training runs (validation history, selected epoch, `model.pt`, `config.pkl`), baseline outputs and test scores |
 | `results/replogle/` | five-split joint and transfer test summaries, DepMap ridge baseline |
 | `docs/` | one protocol note per workflow, linked above |
